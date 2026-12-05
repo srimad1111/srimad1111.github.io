@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Srimad Snehashis — AI/ML Engineer &amp; Data Science Developer</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Srimad Snehashis — AI/ML Engineer, Generative AI Builder, Data Science Developer, and B.Tech Computer Science (Hons) student at XIM University."
+    />
+    <meta
+      name="keywords"
+      content="Srimad Snehashis, AI/ML Engineer, Generative AI, Data Science, RAG, Small Language Models, Portfolio, XIM University"
+    />
+    <meta name="author" content="Srimad Snehashis" />
+    <meta property="og:title" content="Srimad Snehashis — AI/ML Engineer & Data Science Developer" />
+    <meta
+      property="og:description"
+      content="I build intelligent systems and AI-powered applications that turn complex ideas into practical solutions."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FFFFFF] text-[#171717] dark:bg-[#0A0A0A] dark:text-[#F5F5F5] antialiased selection:bg-[#3B82F6]/20 selection:text-[#171717] dark:selection:bg-[#60A5FA]/25 dark:selection:text-[#F5F5F5]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
